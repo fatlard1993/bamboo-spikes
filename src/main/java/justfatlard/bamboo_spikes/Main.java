@@ -17,9 +17,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class Main implements ModInitializer {
 	public static final String MOD_ID = "bamboo-spikes-justfatlard";
+	private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	public static final Identifier BAMBOO_SPIKES_ID = Identifier.fromNamespaceAndPath(MOD_ID, "bamboo_spikes");
 
@@ -64,6 +67,6 @@ public class Main implements ModInitializer {
 			.build();
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, tabKey, bambooSpikesGroup);
 
-		System.out.println("[bamboo-spikes] Loaded bamboo-spikes (server-side with Pandorical)");
+		LOGGER.info("Loaded bamboo-spikes (server-side with Pandorical)");
 	}
 }
