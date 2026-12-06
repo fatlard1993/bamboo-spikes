@@ -3,6 +3,9 @@
     "Bamboo spikes: a trap block made from five bamboo that hurts anything walking onto it, and hurts a great deal more if you fall onto it."
   ],
   "versions": {
+    "2.0.8": [
+      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+    ],
     "2.0.7": [
       "Logs through the mod's SLF4J logger, as the rest of the suite does, rather than printing to stdout.",
       "A mod menu icon: the spike block as the inventory draws it, from its own model and texture, on a dirt floor with a skeleton's skull and a bone among its posts."
