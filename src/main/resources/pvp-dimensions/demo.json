@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Bamboo Keeper", "disguise": "minecraft:panda" },
     "name": "Bamboo Spikes",
     "icon": "bamboo-spikes-justfatlard:bamboo_spikes",
     "about": [
