@@ -4,16 +4,15 @@ import justfatlard.pandorical.api.BlockRegistration;
 import justfatlard.pandorical.api.ItemRegistration;
 import justfatlard.pandorical.api.PandoricalApi;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -56,16 +55,9 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.BLOCK, BAMBOO_SPIKES_ID, BAMBOO_SPIKES_BLOCK);
 		Registry.register(BuiltInRegistries.ITEM, BAMBOO_SPIKES_ID, BAMBOO_SPIKES_ITEM);
 
-		ResourceKey<CreativeModeTab> tabKey = ResourceKey.create(
-			Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath(MOD_ID, "bamboo_spikes"));
-		CreativeModeTab bambooSpikesGroup = FabricCreativeModeTab.builder()
-			.title(Component.literal("Bamboo Spikes"))
-			.icon(() -> new ItemStack(BAMBOO_SPIKES_ITEM))
-			.displayItems((context, entries) -> {
-				entries.accept(new ItemStack(BAMBOO_SPIKES_ITEM));
-			})
-			.build();
-		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, tabKey, bambooSpikesGroup);
+		// Beside the bamboo they are made of, a row above the cactus whose damage they deal
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS)
+			.register(output -> output.insertAfter(Items.BAMBOO, BAMBOO_SPIKES_ITEM));
 
 		LOGGER.info("Loaded bamboo-spikes (server-side with Pandorical)");
 	}
