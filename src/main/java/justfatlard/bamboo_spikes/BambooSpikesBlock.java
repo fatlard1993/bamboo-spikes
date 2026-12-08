@@ -47,7 +47,7 @@ public class BambooSpikesBlock extends Block implements SimpleWaterloggedBlock {
 
 	@Override
 	public FluidState getFluidState(BlockState state) {
-		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
 	}
 
 	@Override
@@ -63,7 +63,7 @@ public class BambooSpikesBlock extends Block implements SimpleWaterloggedBlock {
 		BlockPos blockPos = context.getClickedPos();
 		Direction direction = context.getClickedFace();
 		BlockState blockState = context.getLevel().getBlockState(blockPos.relative(direction.getOpposite()));
-		boolean waterlogged = context.getLevel().getFluidState(blockPos).getType() == Fluids.WATER;
+		boolean waterlogged = context.getLevel().getFluidState(blockPos).isSourceOfType(Fluids.WATER);
 
 		Direction facing = blockState.getBlock() == this && blockState.getValue(FACING) == direction
 			? direction.getOpposite()
