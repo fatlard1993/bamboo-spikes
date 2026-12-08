@@ -3,6 +3,10 @@
     "Bamboo spikes: a trap block made from five bamboo that hurts anything walking onto it, and hurts a great deal more if you fall onto it."
   ],
   "versions": {
+    "2.0.10": [
+      "The short description says what the spikes do to a fall.",
+      "Bamboo spikes are in the Natural Blocks tab after bamboo, in place of a tab of their own."
+    ],
     "2.0.9": [
       "The demo's guide is Bamboo Keeper as a panda, where npcd is installed."
     ],
