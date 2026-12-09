@@ -3,6 +3,9 @@
     "Bamboo spikes: a trap block made from five bamboo that hurts anything walking onto it, and hurts a great deal more if you fall onto it."
   ],
   "versions": {
+    "2.0.11": [
+      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+    ],
     "2.0.10": [
       "The short description says what the spikes do to a fall.",
       "Bamboo spikes are in the Natural Blocks tab after bamboo, in place of a tab of their own."
