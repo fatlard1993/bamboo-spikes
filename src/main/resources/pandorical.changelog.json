@@ -1,6 +1,7 @@
 {
+  "group": "Redstone",
   "overview": [
-    "Bamboo spikes: a trap block made from five bamboo that hurts anything walking onto it, and hurts a great deal more if you fall onto it."
+    "Five bamboo make a spike trap. Walk through it and it pricks like a cactus; fall onto it and it hurts five times what the fall would."
   ],
   "versions": {
     "2.0.11": [
@@ -37,7 +38,7 @@
       "They go on floors, walls and ceilings, and take water.",
       "No collision, so you walk straight through while taking the hit.",
       "Villagers, golems, armor stands and mannequins are left alone.",
-      "Each spike recipe has its own advancement."
+      "The spike recipe joins your recipe book the first time you pick up bamboo."
     ]
   }
 }
