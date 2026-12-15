@@ -8,7 +8,8 @@
     "justfatlard"
   ],
   "contact": {
-    "sources": "https://github.com/fatlard1993/bamboo-spikes"
+    "sources": "https://github.com/fatlard1993/bamboo-spikes",
+    "issues": "https://github.com/fatlard1993/bamboo-spikes/issues"
   },
   "license": "MIT",
   "icon": "assets/bamboo-spikes-justfatlard/icon.png",
