@@ -5,7 +5,7 @@
   ],
   "versions": {
     "2.0.11": [
-      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+      "Runs on Minecraft 26.4."
     ],
     "2.0.10": [
       "The short description says what the spikes do to a fall.",
@@ -14,21 +14,11 @@
     "2.0.9": [
       "The demo's guide is Bamboo Keeper as a panda, where npcd is installed."
     ],
-    "2.0.8": [
-      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-    ],
     "2.0.7": [
-      "Logs through the mod's SLF4J logger, as the rest of the suite does, rather than printing to stdout.",
       "A mod menu icon: the spike block as the inventory draws it, from its own model and texture, on a dirt floor with a skeleton's skull and a bone among its posts."
-    ],
-    "2.0.6": [
-      "Describes itself in one short line of what it adds."
     ],
     "2.0.5": [
       "A demo to play in PvP Dimensions' onboarding."
-    ],
-    "2.0.4": [
-      "Drop changelog notes for changes nothing in the game shows."
     ],
     "2.0.1": [
       "Spikes use normal loot tables, so drop-altering mods affect them."
