@@ -1,6 +1,6 @@
 # Bamboo Spikes
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/bamboo-spikes"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/bamboo-spikes"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Five bamboo make a spike trap. Walk through it and it pricks like a cactus; fall onto it and it hurts five times what the fall would.
 
