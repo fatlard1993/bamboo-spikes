@@ -13,7 +13,7 @@ Lay the bamboo in an X, corners and center, for one. It goes on a floor, a wall 
 
 ### Pandorical
 
-Bamboo Spikes uses Pandorical to register its block and item models and sync them (and the mod's other assets) to clients for correct rendering. Pandorical is required on both the server and every client; there is no vanilla-client fallback.
+The server needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical). Every client needs Pandorical too, which is what draws the spikes; there is no vanilla-client fallback.
 
 ### Development
 
