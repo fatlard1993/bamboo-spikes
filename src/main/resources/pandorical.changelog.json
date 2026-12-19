@@ -4,6 +4,9 @@
     "Five bamboo make a spike trap. Walk through it and it pricks like a cactus; fall onto it and it hurts five times what the fall would."
   ],
   "versions": {
+    "2.0.14": [
+      "The readme shows the mod at work in pictures that each earn their place, cropped to their subject and no heavier than a readme needs."
+    ],
     "2.0.10": [
       "Bamboo spikes are in the Natural Blocks tab after bamboo, in place of a tab of their own."
     ],
