@@ -2,7 +2,7 @@
   "criteria": {
     "has_bamboo": {
       "trigger": "minecraft:inventory_changed",
-      "conditions": { "items": [{ "item": "minecraft:bamboo" }] }
+      "conditions": { "items": [{ "items": "minecraft:bamboo" }] }
     }
   },
   "rewards": { "recipes": ["bamboo-spikes-justfatlard:bamboo_spikes"] }
