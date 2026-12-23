@@ -4,6 +4,9 @@
     "Five bamboo make a spike trap. Walk through it and it pricks like a cactus; fall onto it and it hurts five times what the fall would."
   ],
   "versions": {
+    "2.0.16": [
+      "The bamboo spikes recipe unlocks when you first pick up bamboo, where picking up anything at all unlocked it."
+    ],
     "2.0.10": [
       "Bamboo spikes are in the Natural Blocks tab after bamboo, in place of a tab of their own."
     ],
